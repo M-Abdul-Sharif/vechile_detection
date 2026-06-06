@@ -7,8 +7,7 @@ This project addresses challenges unique to aerial imagery such as small object 
 
 ---
 
-## Live URL :
-   - **TRY IT OUT** <br> 
+
   
 ---
 
@@ -34,19 +33,9 @@ This project addresses challenges unique to aerial imagery such as small object 
     [Important:Replace the " http://backend:8000/detect " in ui.py with " http://127.0.0.1:8000/detect "] <br>
     -**CMD** : streamlit run u.py <br>
 
-  - **docker**: <br>
-      1.install the docker <br>
-      2.clone the project using git <br>
-      3.install the requirements using the below command <br>
-      -**CMD** <br>
-       pip install -r reqiurements.txt <br>
-      4.build and run the docker image using below command: <br>
-     -**CMD**: <br>
-        docker compose build up
+
 ---
-## Author:
-   **JAGAN MOHAN REDDY**<br>
-   Aspiring Data Scientist
+
    
    
       
